@@ -1,0 +1,6 @@
+{
+  "name": "B860H Flasher",
+  "description": "Aplikasi Android USB OTG untuk Unlock Bootloader (UBL), flashing ROM, diagnosa koneksi hardware, dan panduan aman STB ZTE B860H v5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

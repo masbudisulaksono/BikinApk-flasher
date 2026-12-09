@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Amlogic S905X2 WorldCup / MaskROM / Burning Mode (VID 0x1B8E) -->
+    <usb-device vendor-id="7054" product-id="49155" />
+    <usb-device vendor-id="7054" product-id="49156" />
+    <usb-device vendor-id="7054" product-id="49158" />
+    <usb-device vendor-id="7054" product-id="49162" />
+    <usb-device vendor-id="7054" />
+
+    <!-- Android ADB & Fastboot (Google VID 0x18D1) -->
+    <usb-device vendor-id="6353" />
+
+    <!-- ZTE Corporation (VID 0x19D2) -->
+    <usb-device vendor-id="6610" />
+
+    <!-- USB-to-TTL Serial Adapters (CH340, CP210x, FTDI, PL2303) -->
+    <usb-device vendor-id="6790" />
+    <usb-device vendor-id="4292" />
+    <usb-device vendor-id="1027" />
+    <usb-device vendor-id="1659" />
+</resources>
